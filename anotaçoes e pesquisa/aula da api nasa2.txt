@@ -1,0 +1,19 @@
+Api key 
+ZFUHiR1ZD8yNYaaaqRJZappFCEGiBlu8GDYG0cfK
+
+modelo
+http://gateway.marvel.com/v1/public/comics?ts=1&apikey=1234&hash=ffd275c5130566a2916217b101f26150
+
+https://images-api.nasa.gov
+
+
+Ts
+1724239309818
+
+
+Video
+https://www.youtube.com/watch?v=nvgeFhLaSuA
+
+
+pwpoint
+https://slidesgo.com/pt/tema/pitch-deck-para-curta-metragem-de-ficcao-cientifica#search-espaco&position-6&results-268&rs=search

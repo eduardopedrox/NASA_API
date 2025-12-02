@@ -1,0 +1,14 @@
+Api key 
+ZFUHiR1ZD8yNYaaaqRJZappFCEGiBlu8GDYG0cfK
+
+modelo
+http://gateway.marvel.com/v1/public/comics?ts=1&apikey=1234&hash=ffd275c5130566a2916217b101f26150
+
+https://images-api.nasa.gov
+
+
+Ts
+1724239309818
+
+
+https://api.nasa.gov/planetary/apod?api_key=ZFUHiR1ZD8yNYaaaqRJZappFCEGiBlu8GDYG0cfK
